@@ -1,0 +1,42 @@
+/* Layout.css */
+
+.layout {
+  display: flex;             /* sidebar a sinistra + contenuto a destra */
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar / Menu */
+.sidebar {
+  width: 220px;
+  background-color: #1a73e8; /* blu moderno */
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;    /* link in colonna */
+  gap: 15px;                 /* spazio tra i link */
+  box-sizing: border-box;
+}
+
+/* Stile link menu */
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.sidebar a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Contenuto principale */
+.content {
+  flex: 1;                   /* prende tutto lo spazio restante */
+  background-color: #f4f4f9; /* chiaro, grigio molto tenue */
+  padding: 30px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
